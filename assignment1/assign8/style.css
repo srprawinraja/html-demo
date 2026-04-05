@@ -1,0 +1,47 @@
+.social-icons {
+    display: flex;               
+    max-width: 500px;            
+    margin: 30px auto;  
+    transform: translate(-100px, 0px);
+    gap: 20px; 
+}
+
+#youtube {
+    width: 150px;   
+    height: 150px;
+    background-image: url('social-media.png');
+    background-position: 180px -80px;
+}
+#insta {
+    width: 150px;   
+    height: 150px;
+    background-image: url('social-media.png'); 
+    background-position: -30px -80px;
+}
+#x {
+    width: 150px;   
+    height: 150px;
+    background-image: url('social-media.png'); 
+    background-position: -170px -80px;
+}
+
+#tik {
+    width: 150px;   
+    height: 150px;
+    background-image: url('social-media.png'); 
+    background-position: -170px 220px;
+}
+
+
+#wt {
+    width: 150px;  
+    height: 150px;
+    background-image: url('social-media.png'); 
+    background-position: -305px 220px;
+}
+
+
+
+
+
+

@@ -1,0 +1,45 @@
+body{
+    margin-bottom: 20px;
+    font-size: larger; 
+    padding: 10px;
+}
+
+.emptyBox{
+    background-color:darkgrey;
+    width: 360px;
+    height: 100px;
+}
+
+.outerContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 10px;
+}
+.boxContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+.logoContainer, .footerContainer{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    background-color:darkgrey;
+}
+.box{
+    display: flex;
+    width: 490px;
+    height: 100px;
+    background-color:darkgrey;
+    justify-content: center;
+    align-items: center; 
+}
+.footerContainer {
+    justify-content: center;
+    align-items: center;
+}

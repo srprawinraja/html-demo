@@ -1,0 +1,50 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f4f4f4;
+}
+
+/* Box */
+.box {
+    width: 100px;
+    height: 100px;
+    background: #3498db;
+
+    animation: multiStep 4s infinite;
+}
+
+/* Keyframes */
+@keyframes multiStep {
+
+    /* Start */
+    0% {
+        transform: translateX(0) rotate(0deg) scale(1);
+        background: #3498db;
+    }
+
+    /* Move */
+    25% {
+        transform: translateX(150px) rotate(0deg) scale(1);
+        background: #3498db;
+    }
+
+    /* Rotate */
+    50% {
+        transform: translateX(150px) rotate(180deg) scale(1);
+        background: #e74c3c;
+    }
+
+    /* Change color + slight scale */
+    75% {
+        transform: translateX(150px) rotate(180deg) scale(1.3);
+        background: #2ecc71;
+    }
+
+    /* Back to normal */
+    100% {
+        transform: translateX(0) rotate(360deg) scale(1);
+        background: #3498db;
+    }
+}

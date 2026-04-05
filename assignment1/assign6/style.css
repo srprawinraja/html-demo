@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    position: sticky;
+    top: 0px;
+    background-color: yellow;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+.hero {
+    position: relative;
+    height: 400px;
+    background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.book-btn {
+    position: relative;
+    left: 50px;
+    top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.offer {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: red;
+    color: white;
+    padding: 15px 25px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+.welcome {
+    background-color: lightblue;
+    padding: 20px;
+}
+
+.specials {
+    background-color: lightgreen;
+    padding: 20px;
+}
+
+.reviews {
+    padding: 20px;
+}

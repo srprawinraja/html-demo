@@ -1,0 +1,28 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+    
+    /* Smooth transition */
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.btn:hover {
+    background-color: #2ecc71; /* background change */
+    color: #000;               /* text color change */
+    transform: scale(1.1);     /* slight zoom */
+}
